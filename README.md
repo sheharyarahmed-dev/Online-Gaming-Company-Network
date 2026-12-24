@@ -18,7 +18,8 @@ A Computer Networks lab project that simulates the network of an online gaming c
 - DHCP server with DHCP relay
 - DNS and HTTP server hosting a gaming website (game.company.local)
 
-![Network topology](Online Gaming Company Network.png)
+## Network Topology
+![Online Gaming Company Network Topology](topology.png)
 
 ## How to Run
 1. Install Cisco Packet Tracer.
