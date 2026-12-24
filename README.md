@@ -2,6 +2,9 @@
 
 A Computer Networks lab project that simulates the network of an online gaming company in Cisco Packet Tracer.
 
+## Network Topology
+![Network Topology](Online%20Gaming%20Company%20Network.png)
+
 ## Departments
 | Department | Network |
 |---|---|
@@ -17,9 +20,6 @@ A Computer Networks lab project that simulates the network of an online gaming c
 - Route redistribution between routing protocols
 - DHCP server with DHCP relay
 - DNS and HTTP server hosting a gaming website (game.company.local)
-
-## Network Topology
-![Network Topology](Online%20Gaming%20Company%20Network.png)
 
 ## How to Run
 1. Install Cisco Packet Tracer.
