@@ -19,7 +19,7 @@ A Computer Networks lab project that simulates the network of an online gaming c
 - DNS and HTTP server hosting a gaming website (game.company.local)
 
 ## Network Topology
-![Online Gaming Company Network Topology](topology.png)
+![Online Gaming Company Network](topology.png)
 
 ## How to Run
 1. Install Cisco Packet Tracer.
